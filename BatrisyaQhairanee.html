@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Bat </title>
+  <style>
+    /* 🌈 Animated Gradient Background */
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(-45deg, #e8f5e9, #c8e6c9, #a5d6a7, #dcedc8);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      color: #2e7d32;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Header */
+    header {
+      background-color: rgba(165, 214, 167, 0.9);
+      padding: 30px;
+      border-bottom: 3px solid #81c784;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 0 0 15px 15px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #1b5e20;
+    }
+
+    /* Section Style */
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(6px);
+    }
+
+    /* Netflix-style horizontal slider */
+    .slider-container {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .slider {
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 10px;
+      scrollbar-width: none;
+    }
+
+    .slider::-webkit-scrollbar {
+      display: none;
+    }
+
+    .slider img {
+      flex: 0 0 auto;
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .slider img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Scroll buttons */
+    .scroll-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(76, 175, 80, 0.8);
+      border: none;
+      color: white;
+      font-size: 25px;
+      border-radius: 50%;
+      cursor: pointer;
+      padding: 10px 15px;
+      z-index: 5;
+      transition: 0.3s;
+    }
+
+    .scroll-btn:hover {
+      background-color: #388e3c;
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .scroll-btn.left { left: 10px; }
+    .scroll-btn.right { right: 10px; }
+
+    /* Timeline Section */
+    .timeline {
+      background-color: rgba(200, 230, 201, 0.9);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: left;
+    }
+
+    .timeline li {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-left: 5px solid #81c784;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Reveal Box */
+    .reveal-box {
+      background-color: #a5d6a7;
+      color: #1b5e20;
+      padding: 20px;
+      border-radius: 15px;
+      cursor: pointer;
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 1.2em;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .reveal-box:hover {
+      background-color: #81c784;
+      transform: scale(1.05);
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      background-color: rgba(200, 230, 201, 0.9);
+      padding: 20px;
+      border-radius: 15px;
+      animation: fadeIn 1s;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    /* Audio Player */
+    audio {
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    /* Video */
+    .video-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    video {
+      width: 90%;
+      max-width: 700px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    /* Footer */
+    footer {
+      background-color: rgba(165, 214, 167, 0.9);
+      padding: 15px;
+      font-style: italic;
+      border-top: 2px solid #81c784;
+      margin-top: 50px;
+      border-radius: 15px 15px 0 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Kentut </h1>
+    <p>huehue</p>
+  </header>
+
+  <div class="section">
+    <h2>All Kentang Kentut</h2>
+    <p>BATTT aku buat ni untuk kau ingat yang aku suka kau. Ni semua untuk kau hihi</p>
+  </div>
+
+  <div class="section">
+    <h2> Gambar kau je</h2>
+    <p>nak swipe boleh,nak tekan arrow tu pun boleh </p>
+
+    <div class="slider-container">
+      <button class="scroll-btn left" onclick="scrollSlider(-1)">&#10094;</button>
+      <div class="slider" id="photoSlider">
+        <img src="IMG_2101.JPG" alt="Photo 1">
+        <img src="MXZN5910.JPG" alt="Photo 2">
+        <img src="WRTL2943.JPG" alt="Photo 3">
+        <img src="GZRK8914.JPG" alt="Photo 4">
+        <img src="IMG_2101.JPG" alt="Photo 5">
+        <img src="MXZN5910.JPG" alt="Photo 6">
+        <img src="WRTL2943.JPG" alt="Photo 7">
+        <img src="GZRK8914.JPG" alt="Photo 8">
+        <img src="IMG_2101.JPG" alt="Photo 9">
+        <img src="MXZN5910.JPG" alt="Photo 10">
+      </div>
+      <button class="scroll-btn right" onclick="scrollSlider(1)">&#10095;</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Setahun 3 Bulan Tunggu kau (otw 4 bulan)</h2>
+    <div class="timeline">
+      <ul>
+        <li><strong>first time jumpa:</strong> IOI Putrajaya, sombong.</li>
+        <li><strong>First time borak:</strong> hausboom, beli telur ngan maggi untuk chip and huda.</li>
+        <li><strong>benda best:</strong> kau sudi nak keluar ngan aku eventho ada thirdwheel.</li>
+        <li><strong>Today:</strong> You’re my favorite person, my peace, my forever.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Lagu Kita Suka Nyanyi 🎶</h2>
+    <p>Cer teka</p>
+    <audio controls autoplay loop>
+      <source src="Insomniacks, Nabila Razali - Cerita Kita (LIRIK) [OIowubuqjcg].mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="section">
+    <h2>lepas tekan aku janji tak cringe 😳</h2>
+    <div class="reveal-box" onclick="revealMessage()"> Cer tekan (lepas tekan, tekan lagi)</div>
+
+    <div id="message1" class="hidden-message">
+      <p>Kata Pertama: Bat, thank you sebab selalu ada even bila aku cringe ngan ko.</p>
+    </div>
+    <div id="message2" class="hidden-message">
+      <p>Kata kedua: Aku suka cara kau gelak, senyum, and cara kau tengok aku time aku buat lawak bodoh </p>
+    </div>
+    <div id="message3" class="hidden-message">
+      <p>Kata ketiga: Aku harap kita kawan lama-lama (or maybe more 👀), cause u are special for me </p>
+    </div>
+    <div id="message4" class="hidden-message">
+      <p>— With endless kentut, <strong>Jazeel Sulaimy </strong></p>
+    </div>
+  </div>
+
+  <!-- 🎥 First Video -->
+  <div class="section">
+    <h2>Video ni tak sweet mana pun 🎥</h2>
+    <p>Jangan Blushing 😚</p>
+    <div class="video-container">
+      <video controls>
+        <source src="DJRV1734.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <!-- 🎥 Second Video -->
+  <div class="section">
+    <h2>niiii satu lagii aku buattt</h2>
+    <p>kalau suka buat video reaction</p>
+    <div class="video-container">
+      <video controls>
+        <source src="ECHU2352.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <footer>
+    <p>from spiderman for his MJ 🕷</p>
+  </footer>
+
+  <script>
+    /* 💌 Hidden Messages */
+    let currentMessage = 0;
+    function revealMessage() {
+      const messages = [
+        document.getElementById('message1'),
+        document.getElementById('message2'),
+        document.getElementById('message3'),
+        document.getElementById('message4')
+      ];
+      if (currentMessage < messages.length) {
+        messages[currentMessage].style.display = "block";
+        currentMessage++;
+      } else {
+        alert("Dah habis mesej aku 😚");
+      }
+    }
+
+    /* 🎞 Netflix Slider Logic */
+    const slider = document.getElementById('photoSlider');
+    let isDown = false;
+    let startX;
+    let scrollLeft;
+
+    slider.addEventListener('mousedown', (e) => {
+      isDown = true;
+      startX = e.pageX - slider.offsetLeft;
+      scrollLeft = slider.scrollLeft;
+    });
+
+    slider.addEventListener('mouseleave', () => isDown = false);
+    slider.addEventListener('mouseup', () => isDown = false);
+
+    slider.addEventListener('mousemove', (e) => {
+      if(!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - slider.offsetLeft;
+      const walk = (x - startX) * 2;
+      slider.scrollLeft = scrollLeft - walk;
+    });
+
+    // Touch swipe for mobile
+    let touchStartX = 0;
+    slider.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+    slider.addEventListener('touchmove', (e) => {
+      const touchEndX = e.touches[0].clientX;
+      const diff = touchStartX - touchEndX;
+      slider.scrollLeft += diff;
+      touchStartX = touchEndX;
+    });
+
+    // Arrow button scroll
+    function scrollSlider(direction) {
+      const scrollAmount = 300;
+      slider.scrollBy({ left: scrollAmount * direction, behavior: "smooth" });
+    }
+  </script>
+
+</body>
+</html>
